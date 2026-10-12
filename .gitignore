@@ -1,0 +1,24 @@
+# --- 비밀 정보 ---
+.detection_api_key
+src/config/config_for_api.yaml
+.env
+
+# --- 로그 ---
+*.log
+
+# --- 모델 / 데이터 ---
+*.pt
+*.pth
+*.onnx
+
+# 이미지: 대표 결과만 허용
+*.jpg
+*.jpeg
+*.png
+!test_model_old/runs/classify/val/confusion_matrix_normalized.png
+!test_model_old/runs/classify/val/val_batch0_pred.jpg
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

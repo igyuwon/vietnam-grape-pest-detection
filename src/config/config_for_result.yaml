@@ -1,0 +1,28 @@
+# 디바이스(사용자 촬영) 이미지 → 병해충 분석 결과 생성 설정
+# 입력 : IMAGES_ROOT/<device>/capture_YYYYMMDDTHHMMSSmmmZ.jpg
+# 출력 : RESULT_ROOT/<device>/<YYYYMMDD>/<image_stem>/{analysis.jpg, crops/*.jpg, result.json}
+#        RESULT_ROOT/<device>/result.json  (디바이스 단위 전체 이미지 결과 목록)
+
+IMAGES_ROOT: "/mnt/nas3_cts/images"
+DEVICE_REGISTRY: "/mnt/nas3_cts/images/_device-registry.json"
+DEVICES: []   # 비워두면 IMAGES_ROOT 아래 모든 디바이스 폴더를 사용
+
+RESULT_ROOT: "/mnt/nas3_cts/result"
+DETECTION_MODEL_PATH: "/mnt/nas3_cts/experiment/runs/yolo26x_detection_resize_260826/weights/best.pt"
+SOLUTION_PATH: "src/config/solution.txt"
+
+# ---- 학습(resize_images.py)과 동일한 전처리 ----
+TARGET_SIZE: [3264, 2448]   # (w, h) 로 리사이즈 후 상/하 절반으로 분할
+GAMMA: 0.5
+
+# ---- 추론 ----
+CONF: 0.25
+IOU: 0.7
+IMGSZ: 640                  # 학습 IMGSZ와 동일
+DEVICE: "0"
+BATCH_IMAGES: 8             # 한 번에 추론할 원본 이미지 수 (타일은 x2)
+LOAD_WORKERS: 4
+
+# ---- 저장 ----
+CROP_PAD_RATIO: 0.1         # 문제 부분 crop 시 bbox 대비 여백 비율
+OVERWRITE: false            # true면 이미 result.json이 있는 이미지도 재분석

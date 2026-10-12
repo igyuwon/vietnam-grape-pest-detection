@@ -1,0 +1,95 @@
+{
+  "timestamp": "20260629_172705",
+  "weights": "/mnt/nas1/Datasets_modified/cts_koica/model/yolo11s_cts_koica_1024_20260629_153251/weights/best.pt",
+  "n_test": 531,
+  "overall_accuracy": 0.9755,
+  "macro_avg": {
+    "precision": 0.9763,
+    "recall": 0.9767,
+    "f1": 0.9762
+  },
+  "weighted_avg": {
+    "precision": 0.976,
+    "recall": 0.9755,
+    "f1": 0.9754
+  },
+  "per_class": {
+    "Downy Mildew": {
+      "precision": 0.9709,
+      "recall": 0.9804,
+      "f1": 0.9756,
+      "support": 102
+    },
+    "Erineum Mite": {
+      "precision": 0.9714,
+      "recall": 1.0,
+      "f1": 0.9855,
+      "support": 102
+    },
+    "Esca Complex": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 100
+    },
+    "Healthy": {
+      "precision": 0.9487,
+      "recall": 0.9823,
+      "f1": 0.9652,
+      "support": 113
+    },
+    "Powdery Mildew": {
+      "precision": 0.9906,
+      "recall": 0.9211,
+      "f1": 0.9545,
+      "support": 114
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Downy Mildew",
+      "Erineum Mite",
+      "Esca Complex",
+      "Healthy",
+      "Powdery Mildew"
+    ],
+    "matrix": [
+      [
+        100,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        102,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        111,
+        1
+      ],
+      [
+        2,
+        3,
+        0,
+        4,
+        105
+      ]
+    ],
+    "axis": "row=true, col=pred"
+  }
+}

@@ -1,0 +1,22 @@
+# ===== 학습 run 정보 (config_for_train.yaml과 일치) =====
+RUN_PROJECT_DIR: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/runs"
+RUN_NAME: "yolo26x_detection_260617_full"
+FINAL_BEST_DIR: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/models_final"
+
+# split 때 생성된 dataset YAML 경로
+# ※ full 모델은 test split 없음 → aug2 test split으로 이상 여부 확인 (학습 데이터 포함)
+GENERATED_YAML_PATH: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/exp_img_data/output/total/splits/yolo26x_detection_260610_aug2/dataset_split.yaml"
+
+# ===== 평가 대상 split =====
+EVAL_SPLIT: "test"   # "val" or "test"
+
+# ===== 평가 결과 저장 위치 =====
+EVAL_PROJECT_DIR: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/runs/eval_runs"
+EVAL_NAME: "yolo26x_detection_260617_full_eval_test"
+
+# ===== 평가 임계치 =====
+EVAL_PREDICT_THRESHOLD: 0.2
+EVAL_IOU_THRESHOLD: 0.5
+
+# ===== 시각화 저장 여부 =====
+EVAL_SAVE_VIS: true

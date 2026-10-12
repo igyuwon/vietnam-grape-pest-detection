@@ -1,0 +1,64 @@
+names:
+  0: etc
+  1: downy mildew
+  2: thrips
+  3: colomerus vitis
+  4: powdery mildew
+  5: fruit rot
+  6: magnesium deficiency
+
+DETECTION_MODEL_PATH: "/mnt/nas3_cts/experiment/model/yolo26x.pt"
+
+DATASET_ROOT: "/mnt/nas3_cts/experiment/exp_img_data/output/total"     # 원본(unsplit) 루트 권장
+SPLIT_PARENT_DIR: "/mnt/nas3_cts/experiment/exp_img_data/output/total" # 분리 결과 저장 부모
+
+RUN_PROJECT_DIR: "/mnt/nas3_cts/experiment/runs"          # 학습 결과 저장 루트
+RUN_NAME: "yolo26x_detection_260820_full"
+
+FINAL_BEST_DIR: "/mnt/nas3_cts/experiment/models_final"
+
+EPOCHS: 50
+IMGSZ: 640
+BATCH: 2
+DEVICE: "1"
+AMP: False
+CACHE: "disk"
+CLOSE_MOSAIC: 50
+RECT: true
+WORKERS: 8
+
+TRAIN_RATIO: 0.9
+VAL_RATIO: 0.1
+TEST_RATIO: 0.0
+SPLIT_SEED: 42
+USE_SYMLINK: true
+
+COPY_PASTE: 0.0
+AUG_TARGET_CLASSES: [6]
+NBS: 64
+CLS_LOSS: 0.5
+
+
+# # 이미 만들어둔 YOLO 데이터셋 루트(= images/train, labels/train 등이 있는 폴더)
+# YOLO_DATASET_ROOT: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/output_openai_v3/yolo_dataset"
+
+# # 보통은 yolo_dataset/data.yaml이 있으니 이걸 그대로 사용
+# EXISTING_DATA_YAML: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/output_openai_v3/yolo_dataset/data.yaml"
+
+# # (선택) data.yaml이 없을 때 자동 생성할지 여부
+# AUTO_WRITE_YAML_IF_MISSING: false
+
+
+
+# # ===== 테스트(추론)용 =====
+# TEST_MODEL_PATH: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/models_final/gen_image_test2_best.pt"   # 너의 best.pt 실제 경로로
+# #TEST_MODEL_PATH: "/mnt/nas3/Datasets_modified/grape_disease_detection_data//model/detect/best.pt"   # 너의 best.pt 실제 경로로
+# TEST_IMAGE_DIR: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/exp_img_data/test_images"                           # 테스트 이미지 폴더
+# TEST_OUTPUT_DIR: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/exp_img_data/api_model2_result_images"                       # 결과 저장 폴더
+
+# TEST_IMGSZ: 960
+# TEST_CONF: 0.75
+# TEST_IOU: 0.7
+# TEST_MAX_DET: 300
+# TEST_DEVICE: "0"          # GPU 0 / "cpu" 가능
+# TEST_SAVE_JSONL: true

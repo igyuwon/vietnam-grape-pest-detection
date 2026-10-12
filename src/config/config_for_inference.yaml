@@ -1,0 +1,46 @@
+# =========================
+# Inference Config (YOLO)
+# =========================
+
+# ---- Class names (train과 동일 유지) ----
+names:
+  0: etc
+  1: downy mildew
+  2: thrips
+  3: colomerus vitis
+  4: powdery mildew
+  5: fruit rot
+  6: magnesium deficiency
+
+# ---- Model ----
+# 학습 때 사용한 base 모델(yolo11x.pt)이 아니라,
+# 실제 추론에 쓸 weight(best.pt 또는 final)을 여기에 넣는 걸 권장
+DETECTION_MODEL_PATH: "/mnt/nas3_cts/model/detect/best.pt"
+
+# ---- Inference input ----
+INFER_SOURCE: "/mnt/nas3_cts/test_image/images5"   # 폴더/파일/영상 가능
+
+# ---- Output dir ----
+# runs/predict/<RUN_NAME> 형태로 저장되게 분리
+INFER_PROJECT_DIR: "/mnt/nas3_cts/runs/test"
+INFER_RUN_NAME: "images5"
+
+# ---- Inference params ----
+INFER_CONF: 0.25
+INFER_IOU: 0.7
+INFER_IMGSZ: 960          # train IMGSZ와 통일 추천
+INFER_DEVICE: "0"         # "cpu" 또는 "0", "0,1" 등
+INFER_HALF: true          # GPU면 true 권장 (FP16)
+INFER_MAX_DET: 300        # 이미지당 최대 검출 수 (필요 시 조정)
+
+# ---- Save options ----
+INFER_SAVE_IMG: true      # bbox 그린 이미지 저장
+INFER_SAVE_TXT: true      # YOLO txt 저장
+INFER_SAVE_CONF: true     # txt에 conf 추가 저장
+INFER_SAVE_CROP: false    # crop 저장 여부(원하면 true)
+INFER_LINE_THICKNESS: 6   # bbox 두께
+INFER_FONT_SIZE: 22       # 라벨 글씨 크기
+
+# ---- Optional filters ----
+# 특정 클래스만 저장하고 싶을 때 (null이면 전체)
+INFER_CLASSES: null       # 예) [1,2,3]

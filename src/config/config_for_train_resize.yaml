@@ -1,0 +1,37 @@
+# /mnt/nas3_cts/resize 아래 기종(device)별 이미지/라벨로 학습하는 설정
+# 이미지: RESIZE_IMAGES_ROOT/<device>/<date>/*.jpg
+# 라벨  : RESIZE_LABELS_ROOT/<device>/*.txt (+ classes.txt)
+# 라벨(.txt) 파일이 없는 이미지는 자동으로 학습에서 제외된다.
+
+RESIZE_IMAGES_ROOT: "/mnt/nas3_cts/resize/images"
+RESIZE_LABELS_ROOT: "/mnt/nas3_cts/resize/labels"
+DEVICES: []   # 비워두면 RESIZE_IMAGES_ROOT 아래 모든 기종 폴더를 자동으로 사용
+
+DETECTION_MODEL_PATH: "/mnt/nas3_cts/experiment/model/yolo26x.pt"
+
+SPLIT_PARENT_DIR: "/mnt/nas3_cts/experiment/exp_img_data/output/resize_total"
+RUN_PROJECT_DIR: "/mnt/nas3_cts/experiment/runs"
+RUN_NAME: "yolo26x_detection_resize_260826"
+
+FINAL_BEST_DIR: "/mnt/nas3_cts/experiment/models_final"
+
+EPOCHS: 300
+IMGSZ: 640
+BATCH: 4
+DEVICE: "2"
+AMP: False
+CACHE: "disk"
+CLOSE_MOSAIC: 50
+RECT: true
+WORKERS: 8
+
+TRAIN_RATIO: 0.9
+VAL_RATIO: 0.1
+TEST_RATIO: 0.0
+SPLIT_SEED: 42
+USE_SYMLINK: true
+FORCE_REBUILD_SPLIT: false
+
+COPY_PASTE: 0.0
+NBS: 64
+CLS_LOSS: 0.5

@@ -1,0 +1,23 @@
+PUBLIC_ORG_CODE: "Z9FI40"
+#API_URL: "https://deepvisions.co.kr/vms-back/pest/insert-data"
+API_URL: "http://192.168.50.116:8090/pest/insert-data"
+DETECTION_MODEL: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/model/detect/best.pt"
+CLASSIFICATION_MODEL: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/model/classify/best.pt"
+RESULT_ROOT: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/result"
+CONFIDENCE_THRESHOLD: 0.75
+PROCESSED_FOLDERS_FILE: "/mnt/nas3/Datasets_modified/grape_disease_detection_data/log/processed_folders_local.txt"
+WATCH_PATH: "/mnt/nas3_vms/images/25_drone_matrice350rtk_images"
+
+ORG_CODE_MATCH:
+  /mnt/nas3_vms/images/25_drone_matrice350rtk_images: NQ0NFE
+
+
+# 클래스 이름 정의
+names:
+  0: etc
+  1: downy mildew
+  2: thrips
+  3: colomerus vitis
+  4: powdery mildew
+  5: fruit rot
+  6: magnesium deficiency

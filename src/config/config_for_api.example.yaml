@@ -1,0 +1,21 @@
+PUBLIC_ORG_CODE: "Z9FI40"
+API_URL: "http://192.168.50.116:8090/pest/insert-data"
+CLASSES_API_URL: "http://192.168.50.116:8090/pest/classes"
+API_KEY: "<API 키 — 실제 값은 config_for_api.yaml(git 제외)에만 둘 것>"
+DETECTION_MODEL: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/model/detect/best.pt"
+DETECTION_IMGSZ: 960
+CLASSIFICATION_MODEL: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/experiment/model/classify/best.pt"
+RESULT_ROOT: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/disease_result"
+CONFIDENCE_THRESHOLD: 0.35
+LOG_DIR: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/api_log/"
+PROCESSED_DATA_ROOT: "/mnt/nas3/Datasets_modified/vms/grape_disease_detection/processed_original_data"
+
+# 클래스 이름 정의
+names:
+  0: etc
+  1: downy mildew
+  2: thrips
+  3: colomerus vitis
+  4: powdery mildew
+  5: fruit rot
+  6: magnesium deficiency
