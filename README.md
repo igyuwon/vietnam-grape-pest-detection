@@ -16,7 +16,7 @@
 | 5 | fruit rot | 과실 부패 |
 | 6 | magnesium deficiency | 마그네슘 결핍 |
 
-클래스별 현장 대응 방안은 [`src/config/solution.txt`](src/config/solution.txt)에 있으며, 분석 결과 JSON에 함께 담긴다.
+클래스별 현장 대응 방안(한국어·베트남어)은 [`src/config/solution.txt`](src/config/solution.txt)에 있으며, 분석 결과 JSON에 함께 담긴다.
 
 ## 디렉터리 구성
 

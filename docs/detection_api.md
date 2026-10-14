@@ -190,6 +190,7 @@ X-Api-Key: <API 키>
       "class_id": 1,
       "class_name": "downy mildew",
       "name_ko": "노균병",
+      "name_vi": "Bệnh sương mai",
       "confidence": 0.9158,
       "bbox": [1042, 2269, 1335, 2541],
       "crop_image": "1f37c9b9-cf2b-43d2-8f04-eab5f24d85a2/20260622/capture_20260622T082459858Z/crops/00_downy_mildew.jpg"
@@ -199,6 +200,7 @@ X-Api-Key: <API 키>
       "class_id": 1,
       "class_name": "downy mildew",
       "name_ko": "노균병",
+      "name_vi": "Bệnh sương mai",
       "confidence": 0.8909,
       "bbox": [1260, 2420, 1483, 2598],
       "crop_image": "1f37c9b9-cf2b-43d2-8f04-eab5f24d85a2/20260622/capture_20260622T082459858Z/crops/01_downy_mildew.jpg"
@@ -208,6 +210,7 @@ X-Api-Key: <API 키>
       "class_id": 6,
       "class_name": "magnesium deficiency",
       "name_ko": "마그네슘 결핍",
+      "name_vi": "Thiếu magiê",
       "confidence": 0.5087,
       "bbox": [959, 1657, 1177, 1869],
       "crop_image": "1f37c9b9-cf2b-43d2-8f04-eab5f24d85a2/20260622/capture_20260622T082459858Z/crops/02_magnesium_deficiency.jpg"
@@ -217,6 +220,7 @@ X-Api-Key: <API 키>
       "class_id": 1,
       "class_name": "downy mildew",
       "name_ko": "노균병",
+      "name_vi": "Bệnh sương mai",
       "confidence": 0.4007,
       "bbox": [1264, 2646, 1388, 2795],
       "crop_image": "1f37c9b9-cf2b-43d2-8f04-eab5f24d85a2/20260622/capture_20260622T082459858Z/crops/03_downy_mildew.jpg"
@@ -227,6 +231,7 @@ X-Api-Key: <API 키>
       "class_id": 1,
       "class_name": "downy mildew",
       "name_ko": "노균병",
+      "name_vi": "Bệnh sương mai",
       "count": 3,
       "max_confidence": 0.9158,
       "detection_ids": [0, 1, 3],
@@ -239,12 +244,23 @@ X-Api-Key: <API 키>
         "잎이 젖는 관수 방식 개선",
         "배수 상태 점검",
         "강우 후 추가 발생 여부 확인"
+      ],
+      "solutions_vi": [
+        "Loại bỏ lá và chồi non bị nhiễm bệnh",
+        "Dọn sạch tàn dư bệnh và lá rụng",
+        "Phun thuốc trừ nấm phòng trừ bệnh sương mai",
+        "Tỉa tán lá và cải thiện độ thông thoáng",
+        "Điều chỉnh tưới nước để tránh ẩm ướt quá mức",
+        "Cải thiện cách tưới để tránh làm ướt lá",
+        "Kiểm tra tình trạng thoát nước",
+        "Kiểm tra bệnh phát sinh thêm sau mưa"
       ]
     },
     {
       "class_id": 6,
       "class_name": "magnesium deficiency",
       "name_ko": "마그네슘 결핍",
+      "name_vi": "Thiếu magiê",
       "count": 1,
       "max_confidence": 0.5087,
       "detection_ids": [2],
@@ -257,6 +273,16 @@ X-Api-Key: <API 키>
         "토양 시비 상태 점검",
         "다른 영양소 불균형 여부 확인",
         "처리 후 잎 증상 변화 확인"
+      ],
+      "solutions_vi": [
+        "Kiểm tra triệu chứng thiếu magiê",
+        "Phân tích mô lá",
+        "Kiểm tra tình trạng đất",
+        "Phun phân bón lá bổ sung magiê",
+        "Xử lý bằng magie sulfat",
+        "Kiểm tra tình trạng bón phân cho đất",
+        "Kiểm tra sự mất cân bằng các chất dinh dưỡng khác",
+        "Kiểm tra sự thay đổi triệu chứng trên lá sau xử lý"
       ]
     }
   ]
@@ -284,6 +310,7 @@ X-Api-Key: <API 키>
 | `class_id` | integer | 클래스 ID ([6장](#6-클래스-목록)) |
 | `class_name` | string | 클래스명 (영문) |
 | `name_ko` | string | 클래스명 (한글) |
+| `name_vi` | string | 클래스명 (베트남어) |
 | `confidence` | number | 신뢰도 (0~1, 소수 4자리) |
 | `bbox` | integer[4] | `[x1, y1, x2, y2]`. **원본 이미지** 픽셀 좌표 (좌상단, 우하단) |
 | `crop_image` | string | 검출 부위를 잘라낸 이미지 경로. bbox 기준 상하좌우로 10% 여백을 둡니다. |
@@ -295,10 +322,12 @@ X-Api-Key: <API 키>
 | `class_id` | integer | 클래스 ID |
 | `class_name` | string | 클래스명 (영문) |
 | `name_ko` | string | 클래스명 (한글) |
+| `name_vi` | string | 클래스명 (베트남어) |
 | `count` | integer | 이 병해충의 검출 개수 |
 | `max_confidence` | number | 이 병해충 검출 중 가장 높은 신뢰도 |
 | `detection_ids` | integer[] | 해당하는 `detections[].id` 목록 |
-| `solutions` | string[] | 대응방안 목록 |
+| `solutions` | string[] | 대응방안 목록 (한국어) |
+| `solutions_vi` | string[] | 대응방안 목록 (베트남어). `solutions`와 같은 순서·같은 개수 |
 
 검출이 없으면 `detected`는 `false`이고 `detections`, `diseases`는 빈 배열입니다.
 
@@ -306,15 +335,15 @@ X-Api-Key: <API 키>
 
 ## 6. 클래스 목록
 
-| class_id | class_name | name_ko |
-|---|---|---|
-| 0 | etc | 기타·미확인 |
-| 1 | downy mildew | 노균병 |
-| 2 | thrips | 총채벌레 |
-| 3 | colomerus vitis | 포도나무혹응애 |
-| 4 | powdery mildew | 흰가루병 |
-| 5 | fruit rot | 과실 부패 |
-| 6 | magnesium deficiency | 마그네슘 결핍 |
+| class_id | class_name | name_ko | name_vi |
+|---|---|---|---|
+| 0 | etc | 기타·미확인 | Khác · Chưa xác định |
+| 1 | downy mildew | 노균병 | Bệnh sương mai |
+| 2 | thrips | 총채벌레 | Bọ trĩ |
+| 3 | colomerus vitis | 포도나무혹응애 | Nhện lông nhung hại nho |
+| 4 | powdery mildew | 흰가루병 | Bệnh phấn trắng |
+| 5 | fruit rot | 과실 부패 | Thối quả |
+| 6 | magnesium deficiency | 마그네슘 결핍 | Thiếu magiê |
 
 ---
 

@@ -1,84 +1,84 @@
-0. Etc / 기타·미확인
+0. Etc / 기타·미확인 / Khác · Chưa xác định
 
-현장 육안 확인
-추가 사진 촬영
-피해 범위 확인
-병해충 종류 재판별
-피해 잎·과실 제거
-전문가 확인 요청
-경과 관찰
-기타 조치 기록
-
-
-1. Downy Mildew / 노균병
-
-감염 잎·신초 제거
-감염 잔재 및 낙엽 제거
-노균병 방제용 살균제 살포
-캐노피 정리 및 통풍 개선
-과습 방지를 위한 관수 조절
-잎이 젖는 관수 방식 개선
-배수 상태 점검
-강우 후 추가 발생 여부 확인
+현장 육안 확인 | Kiểm tra bằng mắt thường tại hiện trường
+추가 사진 촬영 | Chụp thêm ảnh
+피해 범위 확인 | Kiểm tra phạm vi thiệt hại
+병해충 종류 재판별 | Xác định lại loại sâu bệnh
+피해 잎·과실 제거 | Loại bỏ lá và quả bị hại
+전문가 확인 요청 | Yêu cầu chuyên gia kiểm tra
+경과 관찰 | Theo dõi diễn biến
+기타 조치 기록 | Ghi chép các biện pháp xử lý khác
 
 
-2. Thrips / 총채벌레
+1. Downy Mildew / 노균병 / Bệnh sương mai
 
-총채벌레 발생량 확인
-피해 신초·꽃·과실 확인
-총채벌레 방제용 살충제 살포
-피해가 심한 부위 제거
-주변 잡초·기주식물 관리
-천적 발생 여부 확인
-재발 여부 모니터링
-수확 시 과실 피해 확인
-
-
-3. Colomerus vitis / 포도나무혹응애
-
-응애 피해 정도 확인
-피해 잎 제거
-살비제 살포
-유황제 처리
-발아기 주변 집중 방제
-수확 후 월동 응애 방제
-주변 포도나무 확산 여부 확인
-경과 관찰
+감염 잎·신초 제거 | Loại bỏ lá và chồi non bị nhiễm bệnh
+감염 잔재 및 낙엽 제거 | Dọn sạch tàn dư bệnh và lá rụng
+노균병 방제용 살균제 살포 | Phun thuốc trừ nấm phòng trừ bệnh sương mai
+캐노피 정리 및 통풍 개선 | Tỉa tán lá và cải thiện độ thông thoáng
+과습 방지를 위한 관수 조절 | Điều chỉnh tưới nước để tránh ẩm ướt quá mức
+잎이 젖는 관수 방식 개선 | Cải thiện cách tưới để tránh làm ướt lá
+배수 상태 점검 | Kiểm tra tình trạng thoát nước
+강우 후 추가 발생 여부 확인 | Kiểm tra bệnh phát sinh thêm sau mưa
 
 
-4. Powdery Mildew / 흰가루병
+2. Thrips / 총채벌레 / Bọ trĩ
 
-감염 잎·신초 제거
-흰가루병 방제용 살균제 살포
-유황제 처리
-과실 주변 잎 정리
-캐노피 통풍 개선
-감염 확산 범위 확인
-기온·습도 조건 확인
-재발 여부 모니터링
-
-
-5. Fruit Rot / 과실 부패
-
-부패 과실·송이 제거
-주변 감염 과실 확인
-과실 부패 방제용 살균제 살포
-과실 주변 잎 제거 및 통풍 개선
-과습 방지를 위한 관수 조절
-과도한 질소 시비 여부 확인
-벌레·조류에 의한 과실 상처 확인
-열과·상처 과실 제거
-강우 후 부패 발생 여부 확인
-수확 전 추가 점검
+총채벌레 발생량 확인 | Kiểm tra mật độ bọ trĩ
+피해 신초·꽃·과실 확인 | Kiểm tra chồi non, hoa và quả bị hại
+총채벌레 방제용 살충제 살포 | Phun thuốc trừ sâu phòng trừ bọ trĩ
+피해가 심한 부위 제거 | Loại bỏ các bộ phận bị hại nặng
+주변 잡초·기주식물 관리 | Quản lý cỏ dại và cây ký chủ xung quanh
+천적 발생 여부 확인 | Kiểm tra sự xuất hiện của thiên địch
+재발 여부 모니터링 | Theo dõi khả năng tái phát
+수확 시 과실 피해 확인 | Kiểm tra thiệt hại trên quả khi thu hoạch
 
 
-6. Magnesium Deficiency / 마그네슘 결핍
+3. Colomerus vitis / 포도나무혹응애 / Nhện lông nhung hại nho
 
-마그네슘 결핍 증상 확인
-잎 조직 분석
-토양 상태 확인
-마그네슘 엽면시비
-황산마그네슘 처리
-토양 시비 상태 점검
-다른 영양소 불균형 여부 확인
-처리 후 잎 증상 변화 확인
+응애 피해 정도 확인 | Kiểm tra mức độ thiệt hại do nhện
+피해 잎 제거 | Loại bỏ lá bị hại
+살비제 살포 | Phun thuốc trừ nhện
+유황제 처리 | Xử lý bằng chế phẩm lưu huỳnh
+발아기 주변 집중 방제 | Tập trung phòng trừ vào giai đoạn nảy chồi
+수확 후 월동 응애 방제 | Phòng trừ nhện qua đông sau thu hoạch
+주변 포도나무 확산 여부 확인 | Kiểm tra sự lây lan sang các cây nho xung quanh
+경과 관찰 | Theo dõi diễn biến
+
+
+4. Powdery Mildew / 흰가루병 / Bệnh phấn trắng
+
+감염 잎·신초 제거 | Loại bỏ lá và chồi non bị nhiễm bệnh
+흰가루병 방제용 살균제 살포 | Phun thuốc trừ nấm phòng trừ bệnh phấn trắng
+유황제 처리 | Xử lý bằng chế phẩm lưu huỳnh
+과실 주변 잎 정리 | Tỉa bớt lá quanh chùm quả
+캐노피 통풍 개선 | Cải thiện độ thông thoáng của tán lá
+감염 확산 범위 확인 | Kiểm tra phạm vi lây lan của bệnh
+기온·습도 조건 확인 | Kiểm tra điều kiện nhiệt độ và độ ẩm
+재발 여부 모니터링 | Theo dõi khả năng tái phát
+
+
+5. Fruit Rot / 과실 부패 / Thối quả
+
+부패 과실·송이 제거 | Loại bỏ quả và chùm quả bị thối
+주변 감염 과실 확인 | Kiểm tra các quả bị nhiễm xung quanh
+과실 부패 방제용 살균제 살포 | Phun thuốc trừ nấm phòng trừ thối quả
+과실 주변 잎 제거 및 통풍 개선 | Tỉa lá quanh chùm quả và cải thiện độ thông thoáng
+과습 방지를 위한 관수 조절 | Điều chỉnh tưới nước để tránh ẩm ướt quá mức
+과도한 질소 시비 여부 확인 | Kiểm tra việc bón thừa phân đạm
+벌레·조류에 의한 과실 상처 확인 | Kiểm tra vết thương trên quả do côn trùng và chim gây ra
+열과·상처 과실 제거 | Loại bỏ quả bị nứt và bị tổn thương
+강우 후 부패 발생 여부 확인 | Kiểm tra hiện tượng thối quả sau mưa
+수확 전 추가 점검 | Kiểm tra bổ sung trước khi thu hoạch
+
+
+6. Magnesium Deficiency / 마그네슘 결핍 / Thiếu magiê
+
+마그네슘 결핍 증상 확인 | Kiểm tra triệu chứng thiếu magiê
+잎 조직 분석 | Phân tích mô lá
+토양 상태 확인 | Kiểm tra tình trạng đất
+마그네슘 엽면시비 | Phun phân bón lá bổ sung magiê
+황산마그네슘 처리 | Xử lý bằng magie sulfat
+토양 시비 상태 점검 | Kiểm tra tình trạng bón phân cho đất
+다른 영양소 불균형 여부 확인 | Kiểm tra sự mất cân bằng các chất dinh dưỡng khác
+처리 후 잎 증상 변화 확인 | Kiểm tra sự thay đổi triệu chứng trên lá sau xử lý

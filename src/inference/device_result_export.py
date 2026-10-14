@@ -28,12 +28,15 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from src.utils.config_loader import load_config
 from src.utils.gamma_correction import apply_gamma_correction
 
-_SOLUTION_HEADER_RE = re.compile(r"^(\d+)\.\s*(.+?)\s*/\s*(.+?)\s*$")
+_SOLUTION_HEADER_RE = re.compile(r"^(\d+)\.\s*(.+?)\s*/\s*(.+?)\s*(?:/\s*(.+?)\s*)?$")
 _CAPTURE_TIME_RE = re.compile(r"(\d{8})T(\d{6})(\d{3})Z")
 
 
 def load_solutions(path):
-    """solution.txt → {class_id: {"name_en", "name_ko", "solutions": [...]}}"""
+    """solution.txt → {class_id: {"name_en", "name_ko", "name_vi", "solutions": [...], "solutions_vi": [...]}}
+
+    헤더: "번호. 영문명 / 한글명 / 베트남어명", 대응방안: "한국어 | 베트남어"
+    """
     solutions = {}
     current = None
     for line in Path(path).read_text(encoding="utf-8-sig").splitlines():
@@ -43,9 +46,12 @@ def load_solutions(path):
         m = _SOLUTION_HEADER_RE.match(line)
         if m:
             current = int(m.group(1))
-            solutions[current] = {"name_en": m.group(2), "name_ko": m.group(3), "solutions": []}
+            solutions[current] = {"name_en": m.group(2), "name_ko": m.group(3), "name_vi": m.group(4) or "",
+                                  "solutions": [], "solutions_vi": []}
         elif current is not None:
-            solutions[current]["solutions"].append(line)
+            ko, _, vi = line.partition("|")
+            solutions[current]["solutions"].append(ko.strip())
+            solutions[current]["solutions_vi"].append(vi.strip())
     return solutions
 
 
@@ -157,6 +163,7 @@ def save_image_result(img_path, device_id, image, dets, out_dir, names, solution
             "class_id": cls_id,
             "class_name": names.get(cls_id, str(cls_id)),
             "name_ko": info.get("name_ko", ""),
+            "name_vi": info.get("name_vi", ""),
             "confidence": round(conf, 4),
             "bbox": box,
             "crop_image": str(crop_path),
@@ -167,10 +174,12 @@ def save_image_result(img_path, device_id, image, dets, out_dir, names, solution
             "class_id": cls_id,
             "class_name": names.get(cls_id, str(cls_id)),
             "name_ko": info.get("name_ko", ""),
+            "name_vi": info.get("name_vi", ""),
             "count": 0,
             "max_confidence": 0.0,
             "detection_ids": [],
             "solutions": info.get("solutions", []),
+            "solutions_vi": info.get("solutions_vi", []),
         })
         d["count"] += 1
         d["max_confidence"] = max(d["max_confidence"], round(conf, 4))
